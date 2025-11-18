@@ -1,0 +1,39 @@
+repos:
+  - repo: https://github.com/psf/black
+    rev: 25.1.0
+    hooks:
+      - id: black
+        files: .*\.py$
+        name: black
+        description: runs Black automatically
+        language: python
+
+  - repo: https://github.com/pycqa/isort
+    rev: 5.12.0
+    hooks:
+      - id: isort
+        files: .*\.py$
+        name: isort
+        description: sorts imports automatically
+        language: python
+        args: ["--profile", "black"]
+
+  - repo: https://github.com/pycqa/flake8
+    rev: 7.1.1
+    hooks:
+      - id: flake8
+        files: .*\.py$
+        name: flake8
+        description: runs Flake8 automatically
+        language: python
+        args: ["--max-line-length", "120"]
+
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.8.3
+    hooks:
+      - id: bandit
+        files: .*\.py$
+        name: bandit
+        description: security analysis for Python code
+        language: python
+        args: ["-ll", "-r", "."]

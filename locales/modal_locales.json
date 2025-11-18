@@ -1,0 +1,327 @@
+{
+  "login_modal": {
+    "text": {
+      "en": {
+        "title_log_in": "Log in",
+        "title_register": "Register",
+        "label_email": "Email",
+        "placeholder_email": "Your email",
+        "label_password": "Password",
+        "placeholder_password": "Password",
+        "password_restore_button_text": "Forgot your password?",
+        "login_button_text": "Log in",
+        "placeholder_handle": "Your handle",
+        "placeholder_name": "Name",
+        "placeholder_surname": "Surname",
+        "placeholder_data_of_birth": "Birth date",
+        "placeholder_re_password": "Re-enter password",
+        "label_handle": "Handle",
+        "label_name": "Name",
+        "label_surname": "Surname",
+        "label_data_of_birth": "Date of birth",
+        "label_re_password": "Re-enter password",
+        "register_button_text": "Register",
+        "label_gender": "Gender",
+        "male_radio_input": "Male",
+        "female_radio_input": "Female",
+        "other_radio_input": "Other",
+        "user_agreement_checkbox": "I accept the terms of the user agreement and confirm that I am aware of and consent to the website privacy policy",
+        "competition_rules_checkbox": "I have read and agree to abide  by the terms of the contest",
+        "ad_info_checkbox": "I consent to receiving marketing and information communications from Kamkam"
+      },
+      "ar": {
+        "title_log_in": "تسجيل الدخول",
+        "title_register": "التسجيل",
+        "label_email": "بريدك الإلكتروني",
+        "placeholder_email": "بريدك الإلكتروني",
+        "label_password": "كلمة المرور",
+        "placeholder_password": "كلمة المرور",
+        "password_restore_button_text": "نسيت كلمة المرور؟",
+        "login_button_text": "تسجيل الدخول",
+        "placeholder_handle": "\u200eأسمك المستعار",
+        "placeholder_name": "اسم",
+        "placeholder_surname": "اسم العائلة",
+        "placeholder_data_of_birth": "اليوم.الشهر.العام",
+        "placeholder_re_password": "إعادة إدخال كلمة المرور",
+        "label_handle": "الإسم المستعار",
+        "label_name": "اسم",
+        "label_surname": "اسم العائلة",
+        "label_data_of_birth": "تاريخ الميلاد",
+        "label_re_password": "إعادة إدخال كلمة المرور",
+        "register_button_text": "التسجيل",
+        "label_gender": "نوع الجنس",
+        "male_radio_input": "ذكر",
+        "female_radio_input": "أنثى",
+        "other_radio_input": "أخرى",
+        "user_agreement_checkbox": "أوافق على شروط إتفاقية المستخدم وأؤكد على علمي وموافقتي لسياسة الخصوصية للموقع",
+        "competition_rules_checkbox": "لقد قرأت ووافقت على الالتزام بشروط مسابقة",
+        "ad_info_checkbox": "Kamkam أوافق على تلقي معلومات و اتصالات تسويقية من"
+      }
+    }
+  },
+  "banner_register_login_modal": {
+    "first_banner": {
+      "en": {
+        "title": "100% FREE",
+        "text": "Test your intuition by making free predictions on sports events"
+      },
+      "ar": {
+        "title": "100% مجاني",
+        "text": "اختبر حدسك بتوقع نتائج الأحداث الرياضية"
+      }
+    },
+    "second_banner": {
+      "en": {
+        "title": "Getting started is easy",
+        "text": "Register, make a prediction on an event, and start a series"
+      },
+      "ar": {
+        "title": "لكي تبدأ الأمر سهل",
+        "text": "سجل وتوقع حدثًا رياضيآ وابدأ سلسلة من التوقعات"
+      }
+    },
+    "third_banner": {
+      "en": {
+        "title": "Win cool prizes",
+        "text": "Get to the top of the rankings, earn coins, save up and exchange them for prizes"
+      },
+      "ar": {
+        "title": "اربح جوائز رائعة",
+        "text": "اصعد إلى القمة في التصنيفات، اكسب العملات، وادخرها لتبادلها بجوائز"
+      }
+    }
+  },
+  "cookie_modal": {
+    "text": {
+      "en": {
+        "text": "By continuing to use our website, you automatically agree to the use of cookies. For more information on how we collect, use and protect your data, please see our Privacy Policy",
+        "button_continue": "Continue",
+        "button_learn_more": "Learn more"
+      },
+      "ar": {
+        "text": "باستمرارك في استخدام موقعنا، فإنك توافق تلقائيًا على استخدام ملفات تعريف الارتباط. لمزيد من المعلومات حول كيفية جمع بياناتك واستخدامها وحمايتها، يرجى الاطلاع على سياسة الخصوصية الخاصة بنا",
+        "button_continue": "متابعة",
+        "button_learn_more": "تعلم المزيد"
+      }
+    }
+  },
+  "delete_profile_modal": {
+    "text": {
+      "en": {
+        "title": "Delete Profile",
+        "text": "Do you want to delete your profile? Your account will be frozen for 30 days - you can easily restore it. Your series and achievements will be retained and your stats will be counted in the rankings. After 30 days, your account and all associated data will be deleted without possibility of recovery.",
+        "label_password": "Password",
+        "placeholder_password": "Enter password",
+        "button_delete": "Delete",
+        "button_cancel": "Cancel"
+      },
+      "ar": {
+        "title": "حذف الحساب الشخصي",
+        "text": "هل أنت متأكد أنك تريد حذف الحساب؟ الحساب سيبقى مجمد لمدة ثلاثين يوم في هذه المدة يمكنك استعادة الحساب بسهولة, ستبقى كافة الانجازات والسلاسل محفوظة بعد مرور ثلاثين يوما سيتم حذف الحساب وكل المعلومات المرتبطة به ولن يكون هناك أي وسيلة لاستعادة الحساب",
+        "label_password": "كلمة المرور",
+        "placeholder_password": "ادخل كلمة المرور",
+        "button_delete": "حذف",
+        "button_cancel": "الغاء"
+      }
+    }
+  },
+  "insufficient_coins_modal_window": {
+    "en": {
+      "title":"Insufficient Coins",
+      "description": "You don't have enough coins to redeem for this prize. Keep participating in our contests and competitions to earn more coins. The more you win, the more coins you accumulate!",
+      "ok_button": "OK"
+    },
+    "ar": {
+      "title":"العملات المعدنية غير كافية",
+      "description": "ليس لديك عملات معدنية كافية لاستبدالها بهذه الجائزة، استمر بالمشاركة في المنافسات لكي تحصل على المزيد من العملات المعدنية و كلما ربحت، كلما تحصلت على المزيد منها!",
+      "ok_button": "حسناً"
+    }
+  },
+  "prize_submission_form_modal_window": {
+    "en": {
+      "title": "Congratulations on your win!",
+      "description": "Fill out the details below so we can send you your well-deserved prize",
+      "name_surname_label": "Enter your name and surname as in your ID",
+      "name_surname_placeholder": "Enter name",
+      "id_number_label": "Enter your ID number",
+      "id_number_placeholder": "Enter ID number",
+      "recipient_address_label": "Specify the exact address of the recipient",
+      "recipient_address_placeholder": "Сity-street-building-apartment-additional info",
+      "phone_number_label": "Provide a phone number to contact you",
+      "phone_number_placeholder": "Enter phone number",
+      "email_label": "Specify the e-mail to which the account is registered",
+      "email_placeholder": "Enter email",
+      "review_label": "Your opinion is important to us. Tell us about your impressions of the platform so that we can make it better and more convenient!",
+      "review_placeholder": "Enter message",
+      "send_button": "Send",
+      "required_errors": "Required field",
+      "email_errors": "e.g. example@gmail.com"
+    },
+    "ar": {
+      "title": "تهانينا على فوزك",
+      "description": "يرجى ملء التفاصيل أدناه حتى نتمكن من إرسال جائزتك المستحقة لك",
+      "name_surname_label": "أدخل اسمك ولقبك كما هو في بطاقتك الشخصية",
+      "name_surname_placeholder": "أدخل اسم",
+      "id_number_label": "أدخل رقم بطاقتك الشخصية",
+      "id_number_placeholder": "أدخل رقم بطاقة شخصية",
+      "recipient_address_label": "حدد العنوان الدقيق للمستلم",
+      "recipient_address_placeholder": "مدينة – شارع – بناء – شقة – معلومات إضافية",
+      "phone_number_label": "قدم رقم هاتف للتواصل معك",
+      "phone_number_placeholder": "أدخل رقم هاتف",
+      "email_label": "حدد البريد الإلكتروني الذي تم تسجيل الحساب به",
+      "email_placeholder": "أدخل بريد إلكتروني",
+      "review_label": "رأيك مهم بالنسبة لنا. أخبرنا عن انطباعاتك حول المنصة حتى نتمكن من تحسينها وجعلها أكثر راحة",
+      "review_placeholder": "أدخل رسالة",
+      "send_button": "إرسال",
+      "required_errors": "املأ الفراغ",
+      "email_errors": "مثال example@gmail.com"
+    }
+  },
+  "successful_form_submission_modal_window": {
+    "en": {
+      "title":"CONGRATULATIONS",
+      "description": "You have successfully redeemed your coins for a prize. You can track the delivery status of your prize in «My details» under the «Prizes» section",
+      "ok_button": "OK"
+    },
+    "ar": {
+      "title":"تهانينا",
+      "description": "لقد قمت بنجاح باستبدال عملاتك بجائزة. يمكنك تتبع حالة تسليم جائزتك في قسم 'التفاصيل الشخصية’ تحت قسم الجوائز",
+      "ok_button": "حسناً"
+    }
+  },
+  "recover_password_success_modal_window": {
+    "en": {
+      "title":"RECOVER PASSWORD",
+      "description": "An email has been sent to you with a link to recover your password"},
+    "ar": {
+      "title":"إستعادة كلمة المرور",
+      "description": "تم إرسال بريد إلكتروني إليك مع رابط لاستعادة كلمة المرور الخاصة بك"}
+  },
+  "recover_password_modal_window": {
+    "en": {
+      "title":"RECOVER PASSWORD",
+      "label_email": "Email",
+      "placeholder_email": "Your email",
+      "button": "Recover"},
+    "ar": {
+      "title":"إستعادة كلمة المرور",
+      "label_email": "بريدك الإلكتروني",
+      "placeholder_email": "بريدك الإلكتروني",
+      "button": "إستعيد"}
+  },
+  "delete_profile_modal_window": {
+    "en": {
+      "title":"Delete Profile",
+      "description": "Do you want to delete your profile? Your account will be frozen for 30 days - you can easily restore it. Your series and achievements will be retained and your stats will be counted in the rankings. After 30 days, your account and all associated data will be deleted without possibility of recovery.",
+      "label_password": "Password",
+      "placeholder_password": "Enter password",
+      "delete_button": "Delete",
+      "cancel_button": "Cancel",
+      "restore_password_button": "Forgot your password?"
+    },
+    "ar": {
+      "title":"حذف الحساب الشخصي",
+      "description": "هل أنت متأكد أنك تريد حذف الحساب؟ الحساب سيبقى مجمد لمدة ثلاثين يوم في هذه المدة يمكنك استعادة الحساب بسهولة, ستبقى كافة الانجازات والسلاسل محفوظة بعد مرور ثلاثين يوما سيتم حذف الحساب وكل المعلومات المرتبطة به ولن يكون هناك أي وسيلة لاستعادة الحساب",
+      "label_password": "كلمة المرور",
+      "placeholder_password": "ادخل كلمة المرور",
+      "delete_button": "حذف",
+      "cancel_button": "إلغاء",
+      "restore_password_button": "نسيت كلمة المرور؟"
+    }
+  },
+  "remote_profile_modal_window": {
+    "en": {
+      "title":"Profile deleted",
+      "description": "Before complete removal",
+      "days_before_deletion": "30",
+      "days": "days",
+      "text_before_date": "Your profile was deleted on",
+      "text_after_date": "You can restore your profile within 30 days of deletion, after which it will be irrevocably deleted.",
+      "restore_button": "Restore my profile"
+    },
+    "ar": {
+      "title":"تم حذف الحساب",
+      "description": "قبل أن يتم الحذف الكلي",
+      "days_before_deletion": "30",
+      "days": "يومان",
+      "text_before_date": "تم حذف ملفك الشخصي في",
+      "text_after_date": "يمكنك استعادة ملفك الشخصي خلال 30 يومًا من الحذف، وبعد ذلك سيتم حذفه نهائياً",
+      "restore_button": "استعادة الحساب"
+    }
+  },
+  "restored_profile_modal_window": {
+    "en": {
+      "title":"Profile restored",
+      "description": "You have successfully restored the account  user_nickname  ",
+      "button": "Sign in",
+      "button_ok": "Ok"
+    },
+    "ar": {
+      "title":"تم إستعادة الحساب",
+      "description": "بنجاح user_nickname  تمت استعادة الحساب ",
+      "button": "تسجيل الدخول",
+      "button_ok": "حسناً"
+    }
+  },
+  "reset_password_modal_window": {
+    "en": {
+      "title":"Reset password",
+      "title_new_password":"New password",
+      "old_password_label": "Old password",
+      "old_password_placeholder": "Old password",
+      "new_password_label": "New password",
+      "new_password_placeholder": "New password",
+      "re_enter_password_label": "Re-enter new password",
+      "re_enter_password_placeholder": "Re-enter new password",
+      "reset_password_button": "Reset password"
+    },
+    "ar": {
+      "title":"إعادة تعيين كلمة المرور",
+      "title_new_password":"كلمةالسر الجديدة",
+      "old_password_label": "كلمة المرور القديمة",
+      "old_password_placeholder": "كلمة المرور القديمة",
+      "new_password_label": "كلمة المرور الجديدة",
+      "new_password_placeholder": "كلمة المرور الجديدة",
+      "re_enter_password_label": "أعد إدخال كلمة المرور",
+      "re_enter_password_placeholder": "أعد إدخال كلمة المرور",
+      "reset_password_button": "إعادة تعيين كلمة المرور"
+    }
+  },
+  "password_changed_modal_window": {
+    "en": {
+      "title":"PASSWORD CHANGED",
+      "description": "You have successfully changed your password",
+      "ok_button": "OK"
+    },
+    "ar": {
+      "title":"تم تغيير كلمة المرور",
+      "description": "لقد قمت بتغيير كلمة المرور بنجاح",
+      "ok_button": "موافق"
+    }
+  },
+  "toastify_success": {
+    "en": {
+      "toastify_share_link": "Link copied",
+      "toastify_personal_code_copied": "Personal code copied"
+    },
+    "ar": {
+      "toastify_share_link": "تم نسخ الرابط",
+      "toastify_personal_code_copied": "تم نسخ الرمز الشخصي"
+    }
+  },
+  "toastify_errors": {
+      "toastify_bad_request": "Bad request :("
+  },
+  "edit_personal_information_modal_window": {
+    "en": {
+      "title":"Edit personal information",
+      "description": "Your personal information has been successfully edited",
+      "ok_button": "OK"
+    },
+    "ar": {
+      "title":"تعديل البيانات الشخصية",
+      "description": "تم تعديل بياناتك الشخصية بنجاح",
+      "ok_button": "حسناً"
+    }
+  }
+}

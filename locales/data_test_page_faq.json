@@ -1,0 +1,88 @@
+{
+  "general":
+  {
+    "title":
+    {
+      "en": "General",
+      "ar": "أسئلة عامة"
+    },
+    "general1":
+    {
+      "en":
+      {
+        "title": "How do I get my participation prize?",
+        "text": "Thank you for being with us! If you are among the first 100 users of the platform who guessed the outcome of the match correctly (got the win as a result of your prediction), we will send you an email with instructions on how to get the prize! You can read more about the terms and conditions of our contest here \n\n\n\nIf you have any questions, you can email us at support@kamkam.fun"
+      },
+      "ar":
+      {
+        "title": "كيف أحصل على جائزة المشاركة الخاصة بي؟",
+        "text": "شكرا لك على وجودك معنا! إذا كنت من بين أول 100 مستخدم للمنصة قاموا بالتنبؤ الصحيح للحدث، فسنرسل إليك بريدًا إلكترونيًا يتضمن تعليمات حول كيفية استلام جائزتك! يمكن العثور على مزيد من المعلومات حول شروط مسابقتنا هنا \n\n*رابط لقواعد المسابقة*\n\n إذا كان لديك أي أسئلة، يمكنك الكتابة إلى support@kamkam.fun \n\n"
+      }
+    },
+    "general2":
+    {
+      "en":
+      {
+        "title": "",
+        "text": ""
+      },
+      "ar":
+      {
+        "title": "",
+        "text": ""
+      }
+    },
+    "general3":
+    {
+      "en":
+      {
+        "title": "",
+        "text": ""
+      },
+      "ar":
+      {
+        "title": "",
+        "text": ""
+      }
+    },
+    "general4":
+    {
+      "en":
+      {
+        "title": "",
+        "text": ""
+      },
+      "ar":
+      {
+        "title": "",
+        "text": ""
+      }
+    },
+    "general5":
+    {
+      "en":
+      {
+        "title": "",
+        "text": ""
+      },
+      "ar":
+      {
+        "title": "",
+        "text": ""
+      }
+    },
+    "general6":
+    {
+      "en":
+      {
+        "title": "",
+        "text": ""
+      },
+      "ar":
+      {
+        "title": "",
+        "text": ""
+      }
+    }
+  }
+}

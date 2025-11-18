@@ -1,0 +1,126 @@
+{
+  "profile": {
+    "en": {
+      "statistics_button_tab": "Statistics",
+      "achievements_button_tab": "Achievements",
+      "history_button_tab": "History",
+      "prizes_button_tab": "Prizes",
+      "my_details_button_tab": "My details"
+    },
+    "ar": {
+      "statistics_button_tab": "الإحصائيات",
+      "achievements_button_tab": "الإنجازات",
+      "history_button_tab": "التاريخ",
+      "prizes_button_tab": "الجوائز",
+      "my_details_button_tab": "التفاصيل الشخصية"
+    }
+  },
+  "my_details": {
+    "en": {
+      "delete_profile_button": "Delete profile",
+      "log_out_button": "Log out"
+    },
+    "ar": {
+      "delete_profile_button": "حذف الحساب الشخصي",
+      "log_out_button": "تسجيل الخروج"
+    }
+  },
+  "personal_data": {
+    "en": {
+      "title": "Personal data",
+      "edit_title": "Edit personal info",
+      "label_handle": "Handle",
+      "label_name": "Name",
+      "label_surname": "Surname",
+      "label_data_of_birth": "Date of birth",
+      "placeholder_handle": "Your handle",
+      "placeholder_name": "Name",
+      "placeholder_surname": "Surname",
+      "placeholder_data_of_birth": "Birth date",
+      "edit_button_text": "Edit",
+      "save_button_text": "Save",
+      "cancel_button_text": "Cancel",
+      "label_gender": "Gender",
+      "male_radio_input": "Male",
+      "female_radio_input": "Female",
+      "other_radio_input": "Other"
+    },
+    "ar": {
+      "title": "المعلومات الشخصية",
+      "edit_title": "تعديل المعلومات الشخصية",
+      "label_handle": "الأسم المستعار",
+      "label_name": "اسم",
+      "label_surname": "اسم العائلة",
+      "label_data_of_birth": "تاريخ الميلاد",
+      "placeholder_handle": "الأسم المستعار",
+      "placeholder_name": "اسم",
+      "placeholder_surname": "اسم العائلة",
+      "placeholder_data_of_birth": "اليوم.الشهر.العام",
+      "edit_button_text": "تعديل",
+      "save_button_text": "حفظ",
+      "cancel_button_text": "إلغاء",
+      "label_gender": "نوع الجنس",
+      "male_radio_input": "ذكر",
+      "female_radio_input": "أنثى",
+      "other_radio_input": "أخرى"
+    }
+  },
+  "email": {
+    "en": {
+      "title": "E-mail",
+      "label_email": "My email"
+    },
+    "ar": {
+      "title": "بريدك الإلكتروني",
+      "label_email": "البريد الإلكتروني الشخصي"
+    }
+  },
+  "password": {
+    "en": {
+      "title": "Password",
+      "reset_password_button": "Reset password"
+    },
+    "ar": {
+      "title": "كلمة المرور",
+      "reset_password_button": "إعادة تعيين كلمة المرور"
+    }
+  },
+  "share": {
+    "en": {
+      "title": "Share",
+      "share_link_button": "SHARE LINK"
+    },
+    "ar": {
+      "title": "مشاركة",
+      "share_link_button": "مشاركة الرابط"
+    }
+  },
+  "telegram_personal_code": {
+    "en": {
+      "title": "Telegram personal code",
+      "generate_code_button": "generate code",
+      "information_title_text": "Why should I link my Kamkam account to the Telegram bot?",
+      "first_list_questions_title_text": "Linking your account lets you:",
+      "first_subparagraph_text": "Make Predictions: Directly in Telegram",
+      "second_subparagraph_text": "Get Personalized Notifications: Tailored to your preferences",
+      "third_subparagraph_text": "Stay Updated: With the latest sports news and platform updates",
+      "second_list_questions_title_text": "To link your account:",
+      "first_point_text": "Generate your personal code in the “My details” section on Kamkam",
+      "second_point_text": "Enter the code in the Kamkam Telegram bot",
+      "description": "For issues or help, contact our support team. Enjoy the new features!"
+    },
+    "ar": {
+      "title": "الرمز الشخصي للتيليجرام",
+      "generate_code_button": "توليد التعليمات البرمجية",
+      "information_title_text": "لماذا يجب عليّ ربط حساب Kamkam الخاص بي ببوت تيليجرام؟",
+      "first_list_questions_title_text": ":ربط حسابك يتيح لك",
+      "first_subparagraph_text": "إجراء التوقعات: مباشرة عبر تيليجرام.",
+      "second_subparagraph_text": "تلقي إشعارات مخصصة: تتناسب مع تفضيلاتك.",
+      "third_subparagraph_text": "البقاء على اطلاع: بأحدث الأخبار الرياضية وتحديثات المنصة.",
+      "second_list_questions_title_text": ":لربط حسابك",
+      "first_point_text": "قم بتوليد رمزك الشخصي في قسم 'التفاصيل الشخصية' على Kamkam.",
+      "second_point_text": "أدخل الرمز في بوت تيليجرام الخاص بـ Kamkam.",
+      "description": "للحصول على المساعدة أو حل المشكلات، تواصل مع فريق الدعم لدينا. استمتع بالميزات الجديدة"
+    }
+  }
+}

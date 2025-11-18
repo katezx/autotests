@@ -1,0 +1,32 @@
+{
+  "activate": {
+    "text": {
+      "en": {
+        "title": "Thank you for registering!",
+        "description": "An email was sent to user@email.ru. To confirm your email address, please follow the link in the email.",
+        "button": "OK"
+      },
+      "ar": {
+        "title": "نشكرك على التسجيل!",
+        "description": "تم إرسال بريد إلكتروني إلى user@email.ru. لتأكيد عنوان بريدك الإلكتروني ، يرجى إتباع الرابط الموجود في البريد الإلكتروني.",
+        "button": "حسناً"
+      }
+    }
+  },
+  "confirmation": {
+    "text": {
+      "en": {
+        "title": "Email Confirmed",
+        "description": "Your email address has been successfully confirmed. Now you will stay informed about important news from Kamkam. If you need assistance or have any questions, feel free to reach out to our support team. We are always ready to assist you.",
+        "button_ok": "OK",
+        "button_sing_in": "SIGN IN"
+      },
+      "ar": {
+        "title": "تم تأكيد البريد الالكتروني",
+        "description": "لقد تم تأكيد عنوان بريدك الإلكتروني بنجاح. الآن ستبقى على علم بالأخبار المهمة . إذا كنت بحاجة إلى المساعدة أو لديك أي أسئلة، فلا تتردد في التواصل مع فريق الدعم لدينا. نحن دائما على استعداد لمساعدتك.",
+        "button_ok": "حسناً",
+        "button_sing_in": "دخول"
+      }
+    }
+  }
+}

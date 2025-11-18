@@ -1,0 +1,15 @@
+{
+  "education_modal":
+  {
+    "en": {
+      "title": "TAKE TUTORIAL?",
+      "text": "This is a step-by-step tutorial to help you get started",
+      "button_text": "Get started"
+    },
+    "ar": {
+      "title": "هل تريد الحصول على الخطوات التعليمية؟",
+      "text": "هذة تعليمات خطوة بخطوة لمساعدتك على البدء",
+      "button_text": "البدء"
+    }
+  }
+}

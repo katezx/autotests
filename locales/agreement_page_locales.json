@@ -1,0 +1,26 @@
+{
+  "privacy_policy": {
+    "agreement_title": {
+      "en": "Privacy Policy",
+      "ar": "سياسة الخصوصية"
+    }
+  },
+  "cookie_policy": {
+    "agreement_title": {
+      "en": "Cookie Policy",
+      "ar": "سياسة ملفات تعريف الارتباط"
+    }
+  },
+  "user_agreement": {
+    "agreement_title": {
+      "en": "User agreement",
+      "ar": "إتفاق المستخدم"
+    }
+  },
+  "contest_rules": {
+    "agreement_title": {
+      "en": "Contest terms and conditions",
+      "ar": "شروط وأحكام مسابقة"
+    }
+  }
+}

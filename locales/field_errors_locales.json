@@ -1,0 +1,116 @@
+{
+  "error_field_date_of_birth": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_date_format": "Incorrect date format",
+      "inappropriate_age": "You must be over 18 to use this site",
+      "not_filled_in": "You must enter your date of birth before you can make a prediction"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_date_format": "صيغة التاريخ غير صحيحة",
+      "inappropriate_age": "يجب أن يكون عمرك أكثر من 18 عاماً لاستخدام هذا الموقع",
+      "not_filled_in": "يجب إدخال تاريخ الميلاد قبل البدء في عمل التوقع"
+    }
+  },
+  "error_field_handle": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_handle": "Nickname must contain numbers or Latin letters",
+      "less_three_characters": "Nickname must contain at least 3 characters",
+      "handle_is_not_unique": "This handle is already taken"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_handle": "أسم المستخدم يجب ان يتحوي على أرقام وأحرف",
+      "less_three_characters": "اسم المستخدم يجب أن يتألف من 3 رموز على الأقل",
+      "handle_is_not_unique": "هذا الاسم تم استخدامه من قبل"
+    }
+  },
+  "error_field_name": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_name": "First name must contain only letters"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_name": "يجب أن يحتوي الاسم الأول على أحرف فقط"
+    }
+  },
+  "error_field_surname": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_surname": "Surname must contain only letters"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_surname": "يجب أن يحتوي اللقب على أحرف فقط"
+    }
+  },
+  "error_field_email": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_email": "e.g. example@gmail.com",
+      "email_not_recognized": "Email Not Recognized. Check for typos or try a different email address.",
+      "email_address_long": "Email address may contain no more than 64 characters",
+      "email_is_not_unique": "A customer with this email address is already registered",
+      "email_is_not_registered": "There is no user with this e-mail address"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_email": "مثال example@gmail.com",
+      "email_not_recognized": "البريد الإلكتروني غير معترف به تحقق من وجود أخطاء إملائية أو جرب عنوان بريد إلكتروني آخر",
+      "email_address_long": "يجب ألا يحتوي عنوان البريد الإلكتروني على أكثر من 64 عنصراً",
+      "email_is_not_unique": "هذا البريد الالكتروني تم استعماله سابقا لحساب مستخدم اخر",
+      "email_is_not_registered": "ليس هناك مستخدم بهذا البريد الالكتروني"
+    }
+  },
+  "error_field_password": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_password": "The password must be at least 8 characters long and include at least 1 number and 1 Latin letter"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_password": "كلمة السر يجب أن تحتوي على 8 رموز من بينها رقم وحرف لاتيني على الأقل"
+    }
+  },
+  "error_field_delete_profile_password": {
+    "en": {
+      "required_field": "This field may not be blank.",
+      "invalid_password": "Invalid password."
+    },
+    "ar": {
+      "required_field": "لا يمكن لهذا الحقل ان يكون فارغاً.",
+      "invalid_password": "كلمة المرور غير صحيحة"
+    }
+  },
+  "error_field_re_enter_password": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_re_enter_password": "Passwords do not match"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_re_enter_password": "كلمات المرور غير مطابقة"
+    }
+  },
+  "error_field_old_password": {
+    "en": {
+      "required_field": "Required field",
+      "incorrect_password": "Your old password is incorrect"
+    },
+    "ar": {
+      "required_field": "املأ الفراغ",
+      "incorrect_password": "كلمة المرور القديمة غير صحيحة"
+    }
+  },
+  "error_log_in": {
+    "en": {
+      "incorrect_login_password": "Invalid username or password"
+    },
+    "ar": {
+      "incorrect_login_password": "المستخدم أو كلمة المرورغير صحيحة"
+    }
+  }
+}

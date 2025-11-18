@@ -1,0 +1,76 @@
+{
+  "end_period_timer": {
+    "en": {
+      "title": "Left until the end of the period",
+      "days": "DAYS",
+      "hours":"HOURS",
+      "minutes": "MINUTES",
+      "seconds": "SECONDS",
+      "stub_text": "Period is complete, to continue,refresh the page"
+    },
+    "ar": {
+      "title": "الوقت المتبقي حتي نهاية المدة",
+      "days": "أيام",
+      "hours":"ساعات",
+      "minutes": "دقائق",
+      "seconds": "ثواني",
+      "stub_text": "اكتملت الفترة، للمتابعةقم بتحديث الصفحة"
+    }
+  },
+  "coins_for_places": {
+    "en": {
+      "title": "Earn сoins for top places",
+      "winning_streak_title": "Prizes for the longest winning series",
+      "losing_streak_title": "Prize for the longestlosing series",
+      "winning_title": "Prize for the highestnumber of winning predictions",
+      "first_place": "1st Place",
+      "second_place": "2nd Place",
+      "third_place": "3rd Place",
+      "coins": "coins"
+    },
+    "ar": {
+      "title": "اجمع العملات المعدنية لتحصل على مراكز متقدمة",
+      "winning_streak_title": "جوائز لأطول تسلسل فائز",
+      "losing_streak_title": "جوائز لأطولتسلسل خاسر",
+      "winning_title": "جوائز لأعلىعدد من التوقعات الفائزة",
+      "first_place": "المركز الأول",
+      "second_place": "المركز الثاني",
+      "third_place": "المركز الثالث",
+      "coins": "عملات معدنية"
+    }
+  },
+  "list_prizes_purchases": {
+    "en": {
+      "title": "Win and accumulate coins to redeem for prizes",
+      "button_get": "GET"
+    },
+    "ar": {
+      "title": "اجمع العملات المعدنية لكي تستبدلها بجوائز",
+      "button_get": "احصل"
+    }
+  },
+  "learn_details": {
+    "en": {
+      "title": "How to take part",
+      "first_banner_text": "Select a match from the event list",
+      "first_banner_not_authorized_text": "Register or log in to your account",
+      "second_banner_text": "Make a prediction for one of the outcomes in the event card",
+      "third_banner_text": "Rack up your streak of predictions, either winning or losing",
+      "make_prediction_button": "Make a prediction",
+      "view_tutorial_button": "View tutorial",
+      "rankings_button": "Rating",
+      "conditions_button": "FULL TERMS AND CONDITIONS"
+    },
+    "ar": {
+      "title": "كيفية المشاركة",
+      "first_banner_text": "قم باختيار مباراة من قائمة الأحداث",
+      "first_banner_not_authorized_text": "سجّل أو سجل الدخول لحسابك الشخصي",
+      "second_banner_text": "قم بعمل التوقعات باختيار واحدة من النتيجتين في بطاقة الحدث",
+      "third_banner_text": "زد من سلسلة توقعاتك ، سواء بالفوز أو الخسارة",
+      "make_prediction_button": "ابدأ توقع",
+      "view_tutorial_button": "مشاهدة الخطوات التعليمية",
+      "rankings_button": "التقييم",
+      "conditions_button": "كافة الشروط والأحكام"
+    }
+  }
+}

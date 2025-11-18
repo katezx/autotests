@@ -1,0 +1,52 @@
+{
+  "headers":{
+    "en": {
+      "predictions_tab": "Predictions",
+      "rankings_tab": "Rankings",
+      "winners_tab": "Winners",
+      "prizes_tab": "Prizes",
+      "faq_button": "FAQ",
+      "sign_in_button": "Sign in",
+      "sign_up_button": "Sign up"
+    },
+    "ar": {
+      "predictions_tab": "التوقعات",
+      "rankings_tab": "الترتيب",
+      "winners_tab": "الرابحون",
+      "prizes_tab": "الجوائز",
+      "faq_button": "الأسئلة الأكثر شيوعاً",
+      "sign_in_button": "دخول",
+      "sign_up_button": "إنشاء حساب"
+    }
+  },
+  "langs_menu": {
+    "en": {
+      "langs_menu_button": "en",
+      "langs_en_tab": "English (EN)",
+      "langs_ar_tab": "Arabic (AR)"
+    },
+    "ar": {
+      "langs_menu_button": "ar",
+      "langs_en_tab": "الانكليزية (EN)",
+      "langs_ar_tab": "العربية (AR)"
+    }
+  },
+  "profile_menu":{
+    "en": {
+      "statistics_button": "Statistics",
+      "achievements_button": "Achievements",
+      "history_button": "History",
+      "my_prizes_button": "Prizes",
+      "my_details_button": "My details",
+      "log_out_button": "Log out"
+    },
+    "ar": {
+      "statistics_button": "الإحصائيات",
+      "achievements_button": "الإنجازات",
+      "history_button": "التاريخ",
+      "my_prizes_button": "الجوائز",
+      "my_details_button": "التفاصيل الشخصية",
+      "log_out_button": "تسجيل الخروج"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+stages:
+  - check_commit_and_branch
+  - linters_check
+  - build
+  - test
+  - history_sync
+  - allure_generate
+  - upload
+
+include:
+  - project: devops/gitlab-ci
+    ref: master
+    file:
+      - jobs/check_commit_email.yaml
+      - jobs/docker-build.yaml
+
+variables:
+  DOCKER_IMAGE_REGISTRY: $CI_REGISTRY
+  DOCKER_IMAGE_PROJECT: streak
+  DOCKER_IMAGE_NAME: $CI_PROJECT_NAME
+  DOCKER_IMAGE_TAG: latest
+  AWS_S3_BUCKET: "allurematchreport-backup-bucket"
+  AWS_DEFAULT_REGION: "ru-central1"
+
+check_commit_and_branch:
+  extends:
+    - .check_commit_email
+
+.linters_check:
+  image: python:3.12-alpine3.17
+  rules:
+    - when: always
+    - changes:
+        - "**/*.py"
+
+.run_tests:
+  image: $DOCKER_IMAGE_REGISTRY/$DOCKER_IMAGE_PROJECT/$DOCKER_IMAGE_NAME:$DOCKER_IMAGE_TAG
+  stage: test
+  script:
+    - mkdir -p ./allure-history/$ENVIRONMENT
+    - pytest -v --alluredir=./allure-history/$ENVIRONMENT/allure-results || true
+  artifacts:
+    paths:
+      - ./allure-history
+  tags:
+    - docker_builder_test
+
+.allure_generate:
+  image: $DOCKER_IMAGE_REGISTRY/$DOCKER_IMAGE_PROJECT/$DOCKER_IMAGE_NAME:$DOCKER_IMAGE_TAG
+  stage: allure_generate
+  script:
+    - allure generate -c ./allure-history/$ENVIRONMENT/allure-results -o allure-report
+  artifacts:
+    paths:
+      - ./allure-history
+      - ./allure-report
+  tags:
+    - docker_builder_test
+
+.upload_s3:
+  stage: upload
+  image:
+    name: amazon/aws-cli:2.22.35
+    entrypoint: [""]
+  script:
+    - aws --endpoint-url=https://storage.yandexcloud.net  s3 sync allure-report s3://$AWS_S3_BUCKET/reports/streak/$ENVIRONMENT --acl public-read
+  tags:
+    - docker_builder_test
+
+.histry_sync:
+  stage: history_sync
+  image:
+    name: amazon/aws-cli:2.22.35
+    entrypoint: [""]
+  script:
+    - aws --endpoint-url=https://storage.yandexcloud.net  s3 sync s3://$AWS_S3_BUCKET/reports/streak/$ENVIRONMENT/history ./allure-history/$ENVIRONMENT/allure-results/history
+    - ls -la ./allure-history/$ENVIRONMENT/allure-results
+  artifacts:
+    paths:
+      - ./allure-history
+  tags:
+    - docker_builder_test
+
+lint_black:
+  stage: linters_check
+  extends: .linters_check
+  script:
+    - pip install black
+    - black --check .
+  allow_failure: true
+
+lint_isort:
+  stage: linters_check
+  extends: .linters_check
+  script:
+    - pip install isort
+    - isort --profile black --check-only .
+  allow_failure: false
+
+lint_flake8:
+  stage: linters_check
+  extends: .linters_check
+  script:
+    - pip install flake8
+    - flake8 .
+  allow_failure: false
+
+lint_bandit:
+  stage: linters_check
+  extends: .linters_check
+  script:
+    - pip install bandit
+    - bandit -r . --severity-level medium --confidence-level medium --skip B101,B110
+  allow_failure: false
+
+build:
+  stage: build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master" && $CI_PIPELINE_SOURCE == "push"'
+      when: always
+    - when: never
+  variables:
+    DOCKER_FILE: .docker/Dockerfile
+  extends:
+    - .docker_before_sript_registry_auth
+    - .docker_build
+  tags:
+    - docker_builder_test
+
+test_sandbox:
+  extends:
+    - .run_tests
+  variables:
+    HOST: "https://"
+    HOST_ADMIN: "https://"
+    VIEWPORT_SIZE: '{"width": 1440, "height": 900}'
+    USERS: $SANDBOX_USERS
+    HTTP_AUTHENTICATION_DATA: $SANDBOX_HTTP_DATA
+    ENVIRONMENT: "SANDBOX"
+  environment:
+    name: SANDBOX
+    url: https://allurematchreport-backup-bucket.website.yandexcloud.net/reports/streak/SANDBOX/index.html
+  when: manual
+
+history_sync_sandbox:
+  extends:
+    - .histry_sync
+  variables:
+    ENVIRONMENT: "SANDBOX"
+  needs:
+    - test_sandbox
+
+allure_generate_sandbox:
+  extends:
+    - .allure_generate
+  variables:
+    ENVIRONMENT: "SANDBOX"
+  needs:
+    - history_sync_sandbox
+
+upload_sandbox:
+  extends:
+    - .upload_s3
+  variables:
+    ENVIRONMENT: "SANDBOX"
+  needs:
+    - allure_generate_sandbox
+
+test_sandbox1:
+  extends:
+    - .run_tests
+  variables:
+    HOST: "https://"
+    HOST_ADMIN: "https://"
+    VIEWPORT_SIZE: '{"width": 1440, "height": 900}'
+    USERS: $SANDBOX1_USERS
+    HTTP_AUTHENTICATION_DATA: $SANDBOX1_HTTP_DATA
+    ENVIRONMENT: "SANDBOX1"
+  environment:
+    name: SANDBOX1
+    url: https://allurematchreport-backup-bucket.website.yandexcloud.net/reports/streak/SANDBOX1/index.html
+  when: manual
+
+history_sync_sandbox1:
+  extends:
+    - .histry_sync
+  variables:
+    ENVIRONMENT: "SANDBOX1"
+  needs:
+    - test_sandbox1
+
+allure_generate_sandbox1:
+  extends:
+    - .allure_generate
+  variables:
+    ENVIRONMENT: "SANDBOX1"
+  needs:
+    - history_sync_sandbox1
+
+upload_sandbox1:
+  extends:
+    - .upload_s3
+  variables:
+    ENVIRONMENT: "SANDBOX1"
+  needs:
+    - allure_generate_sandbox1
+
+test_prod:
+  extends:
+    - .run_tests
+  variables:
+    HOST: "https://"
+    HOST_ADMIN: "https://"
+    VIEWPORT_SIZE: '{"width": 1440, "height": 900}'
+    USERS: $PROD_USERS
+    ENVIRONMENT: "PROD"
+  environment:
+    name: PROD
+    url: https://allurematchreport-backup-bucket.website.yandexcloud.net/reports/streak/PROD/index.html
+  when: manual
+
+history_sync_prod:
+  extends:
+    - .histry_sync
+  variables:
+    ENVIRONMENT: "PROD"
+  needs:
+    - test_prod
+
+allure_generate_prod:
+  extends:
+    - .allure_generate
+  variables:
+    ENVIRONMENT: "PROD"
+  needs:
+    - history_sync_prod
+
+upload_prod:
+  extends:
+    - .upload_s3
+  variables:
+    ENVIRONMENT: "PROD"
+  needs:
+    - allure_generate_prod

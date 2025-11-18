@@ -1,0 +1,26 @@
+{
+  "my_results": {
+    "text": {
+      "en": {
+        "title": "My results",
+        "current_series_title": "Current series",
+        "total_for_the_period_title": "Total for the period",
+        "all_statistics_button_text": "All statistics",
+        "user_is_not_authorized": {
+          "current_series_text": "Starta series",
+          "total_for_the_period_text": "No winsyet"
+        }
+      },
+      "ar": {
+        "title": "النتائج الشخصية",
+        "current_series_title": "سلسلة التوقعات الحالية",
+        "total_for_the_period_title": "إجمالي المدة",
+        "all_statistics_button_text": "مجمل الإحصائيات",
+        "user_is_not_authorized": {
+          "current_series_text": "ابدأتسلسل توقعات",
+          "total_for_the_period_text": "لا يوجد مكاسبحتى الآن"
+        }
+      }
+    }
+  }
+}
